@@ -829,6 +829,20 @@ Cliffhanger: [Aakhir ki ek tez twist ya sawal wali line]</div>
   <script>
     const STORIES_DATA = [
       {
+        id: "band-lift-ka-chautha-button",
+        title: "Band Lift Ka Chautha Button",
+        category: "Mystery",
+        readTime: "2 min read",
+        date: "02 Dec 2026",
+        excerpt: "Imarat mein sirf teen manzilein thi, lekin lift ke panel par '4' ka button chamak raha tha.",
+        paragraphs: [
+          "Raat ke das baje Aarav apne dost se milne ek purani choti building mein gaya. Lift ke andar sirf teen buttons dikhne chahiye the—G, 1, aur 2.",
+          "Par aakhiri kone mein ek chautha button laga tha, jis par halka laal nishaan tha. Jab Aarav ne '2' dabaya, toh lift rukne ke bajay bina kisi awaaz ke neeche ki taraf jaane lagi.",
+          "Jab darwaza khula toh wahan koi parking ya basement nahi tha, balki ek lamba sa safed corridor tha jiske aakhir mein ek hi kursi rakhi thi."
+        ],
+        cliffhanger: "Jab Aarav ne peeche mud kar lift dekhi, toh darwaza band ho chuka tha—aur button panel par ab '2' ya '4' nahi, balki 'Aarav' likha chamak raha tha."
+      },
+      {
         id: "aakhiri-local-1142",
         title: "11:42 Ki Aakhiri Local",
         category: "Horror",

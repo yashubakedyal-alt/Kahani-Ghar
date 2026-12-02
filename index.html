@@ -5,9 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kahaani Ghar — Mystery &amp; Suspense Stories</title>
 
-  <!-- =====================================================================
-       GOOGLE ADSENSE SITE SCRIPT (ca-pub-7309588600605215)
-       ===================================================================== -->
   <meta name="google-adsense-account" content="ca-pub-7309588600605215" />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7309588600605215" crossorigin="anonymous"></script>
 
@@ -47,7 +44,6 @@
       overflow-x: hidden;
     }
 
-    /* Top Header */
     .topbar {
       position: sticky;
       top: 0;
@@ -119,7 +115,6 @@
       border-color: rgba(255, 255, 255, 0.28);
     }
 
-    /* Main Container */
     .wrap {
       max-width: 780px;
       margin: 0 auto;
@@ -143,7 +138,6 @@
       color: var(--muted);
     }
 
-    /* AdSense Slot Container */
     .ad-slot-box {
       margin: 14px 0 18px;
       padding: 10px 12px;
@@ -168,7 +162,6 @@
       padding: 6px 4px;
     }
 
-    /* Search & Filter Controls */
     .controls {
       display: flex;
       flex-direction: column;
@@ -231,7 +224,6 @@
       border-color: var(--accent);
     }
 
-    /* Story Cards Grid */
     .grid {
       display: grid;
       grid-template-columns: 1fr;
@@ -325,7 +317,6 @@
       font-size: 14px;
     }
 
-    /* Footer */
     footer {
       max-width: 780px;
       margin: 0 auto;
@@ -361,7 +352,6 @@
       color: var(--text);
     }
 
-    /* Full-Screen Story Reader */
     .reader {
       position: fixed;
       inset: 0;
@@ -473,7 +463,6 @@
       color: #fecdd3;
     }
 
-    /* Modals */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -682,7 +671,6 @@
       <p>Chhoti, tez padhne wali mystery aur suspense kahaniyan—seedha ek tap mein.</p>
     </section>
 
-    <!-- Top Banner AdSense Slot -->
     <div class="ad-slot-box" data-ad-slot-box>
       <span class="ad-tag">Advertisement</span>
       <ins class="adsbygoogle"
@@ -716,7 +704,6 @@
 
     <section class="grid" id="storiesGrid"></section>
 
-    <!-- Bottom AdSense Slot -->
     <div class="ad-slot-box" style="margin-top: 22px;" data-ad-slot-box>
       <span class="ad-tag">Advertisement</span>
       <ins class="adsbygoogle"
@@ -741,7 +728,6 @@
     </div>
   </footer>
 
-  <!-- Full-Screen Story Reader -->
   <div class="reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
     <div class="progress-track">
       <div class="progress-fill" id="progressFill"></div>
@@ -766,7 +752,6 @@
         <div class="reader-body" id="readerBody"></div>
         <div class="cliffhanger" id="readerCliffhanger"></div>
 
-        <!-- Reader End AdSense Slot -->
         <div class="ad-slot-box" style="margin-top: 24px;" data-ad-slot-box>
           <span class="ad-tag">Advertisement</span>
           <ins class="adsbygoogle"
@@ -783,7 +768,6 @@
     </div>
   </div>
 
-  <!-- AI Story Generator Helper Modal -->
   <div class="modal-backdrop" id="helperModal" role="dialog" aria-modal="true" aria-labelledby="helperTitle">
     <div class="modal">
       <div class="modal-head">
@@ -830,7 +814,6 @@ Cliffhanger: [Aakhir ki ek tez twist ya sawal wali line]</div>
     </div>
   </div>
 
-  <!-- Info / Policy Modal -->
   <div class="modal-backdrop" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="infoTitle">
     <div class="modal">
       <div class="modal-head">
@@ -844,10 +827,21 @@ Cliffhanger: [Aakhir ki ek tez twist ya sawal wali line]</div>
   <div class="toast" id="toast"></div>
 
   <script>
-    // =========================================================================
-    // STORIES_DATA: Yahan aap apni nayi kahaniyan aasani se jod sakte hain.
-    // =========================================================================
     const STORIES_DATA = [
+      {
+        id: "band-lift-ka-chautha-button",
+        title: "Band Lift Ka Chautha Button",
+        category: "Mystery",
+        readTime: "2 min read",
+        date: "02 Dec 2026",
+        excerpt: "Imarat mein sirf teen manzilein thi, lekin lift ke panel par '4' ka button chamak raha tha.",
+        paragraphs: [
+          "Raat ke das baje Aarav apne dost se milne ek purani choti building mein gaya. Lift ke andar sirf teen buttons dikhne chahiye the—G, 1, aur 2.",
+          "Par aakhiri kone mein ek chautha button laga tha, jis par halka laal nishaan tha. Jab Aarav ne '2' dabaya, toh lift rukne ke bajay bina kisi awaaz ke neeche ki taraf jaane lagi.",
+          "Jab darwaza khula toh wahan koi parking ya basement nahi tha, balki ek lamba sa safed corridor tha jiske aakhir mein ek hi kursi rakhi thi."
+        ],
+        cliffhanger: "Jab Aarav ne peeche mud kar lift dekhi, toh darwaza band ho chuka tha—aur button panel par ab '2' ya '4' nahi, balki 'Aarav' likha chamak raha tha."
+      },
       {
         id: "aakhiri-local-1142",
         title: "11:42 Ki Aakhiri Local",
@@ -906,7 +900,6 @@ Cliffhanger: [Aakhir ki ek tez twist ya sawal wali line]</div>
       }
     ];
 
-    // App State
     let currentCategory = "All";
     let searchQuery = "";
     let activeStory = null;
@@ -1070,7 +1063,6 @@ Cliffhanger: [Aakhir ki ek tez twist ya sawal wali line]</div>
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
-    // AI Helper Functions
     function openHelper() {
       helperModalEl.classList.add("open");
       document.body.style.overflow = "hidden";
@@ -1208,7 +1200,6 @@ Cliffhanger: [Aakhir ki ek tez twist ya sawal wali line]</div>
       }
     }
 
-    // Event Listeners
     tabsEl.addEventListener("click", (e) => {
       const btn = e.target.closest(".tab");
       if (!btn) return;
@@ -1232,7 +1223,6 @@ Cliffhanger: [Aakhir ki ek tez twist ya sawal wali line]</div>
       if (e.target === infoModalEl) closeInfoModal();
     });
 
-    // Initial Render
     renderStories();
     initAdSenseSlots();
   </script>
